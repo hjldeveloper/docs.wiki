@@ -1,4 +1,4 @@
-- redis-cluster 고가용성 구성 스크립트 생성
+- redis-cluster 고가용성 구성 스크립트 생성 [create-cluster.sh]
   
   ```
   #!/bin/bash
@@ -151,7 +151,7 @@
   ENTRYPOINT ["/entrypoint.sh"]
   ```
   
-- entrypoint.sh에 고가용성 스크립트 실행 command 추가
+- entrypoint.sh에 고가용성 스크립트 실행 command 추가 [entrypoint.sh]
   
   ```
   #!/usr/bin/dumb-init /bin/sh
@@ -195,3 +195,5 @@
   --loadmodule /opt/redis-stack/lib/redisbloom.so ${REDISBLOOM_ARGS} \
   ${REDIS_ARGS}
   ```
+
+**container 기동 시 entrypoint.sh가 실행되면서 create-cluster.sh 스크립트가 실행되어 고가용성 구성이 맺어짐**
