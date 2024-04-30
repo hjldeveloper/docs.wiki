@@ -10,4 +10,10 @@
     <ul>
         <li><a href="https://github.com/hjldeveloper/docs/wiki/MongoDB-%EB%B3%B4%EC%95%88-%EC%9D%B8%EC%A6%9D-%EC%84%A4%EC%A0%95">MongoDB 보안 인증 설정</a></li>
     </ul>
+</details>
+<details>
+    <summary>Redis</summary>
+    <ul>
+        <li><a href="https://github.com/hjldeveloper/docs/wiki/Redis%E2%80%90cluster-%EA%B3%A0%EA%B0%80%EC%9A%A9%EC%84%B1-%EA%B5%AC%EC%84%B1-%EC%9E%90%EB%8F%99%ED%99%94-%EC%8A%A4%ED%81%AC%EB%A6%BD%ED%8A%B8">Redis‐cluster 고가용성 구성 자동화 스크립트</a></li>
+    </ul>
 </details> 
